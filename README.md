@@ -8,4 +8,4 @@
 python3 link_basket.py notes.txt > reading-list.md
 ```
 
-独立实现，功能选题参考 [urls-md](https://github.com/sindresorhus/urls-md)。
+独立实现。
