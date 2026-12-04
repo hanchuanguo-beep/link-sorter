@@ -1,4 +1,4 @@
-"""Link Basket · 链接篮"""
+"""Link Sorter · 链接整理"""
 
 import argparse
 import re
@@ -30,7 +30,7 @@ def reading_list(source):
         label = ' '.join(re.sub(r'[-_]+', ' ', slug).split()) or host
         groups.setdefault(host, {}).setdefault(url, label)
 
-    sections = ['# 链接篮 · 阅读清单']
+    sections = ['# 链接整理 · 阅读清单']
     for host, links in sorted(groups.items()):
         entries = [f'- [ ] [{markdown_label(label)}](<{url}>)' for url, label in links.items()]
         sections.append(f'## {markdown_label(host)}\n\n' + '\n'.join(entries))

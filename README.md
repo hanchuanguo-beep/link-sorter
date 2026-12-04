@@ -1,4 +1,4 @@
-# Link Basket · 链接篮
+# Link Sorter · 链接整理
 
 按域名整理网址，合并仅锚点不同的链接，生成 Markdown 阅读待办。
 
